@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?><sqlb_project><db path="C:/Users/alimo/Downloads/sample-database.db" readonly="0" foreign_keys="1" case_sensitive_like="0" temp_store="0" wal_autocheckpoint="1000" synchronous="2"/><attached/><window><main_tabs open="structure browser pragmas query" current="3"/></window><tab_structure><column_width id="0" width="300"/><column_width id="1" width="0"/><column_width id="2" width="100"/><column_width id="3" width="1920"/><column_width id="4" width="0"/><expanded_item id="0" parent="1"/><expanded_item id="1" parent="1"/><expanded_item id="2" parent="1"/><expanded_item id="3" parent="1"/></tab_structure><tab_browse><table title="sales" custom_title="0" dock_id="2" table="4,5:mainsales"/><dock_state state="000000ff00000000fd00000001000000020000043c000002befc0100000002fb000000160064006f0063006b00420072006f007700730065003101000000000000043c0000000000000000fb000000160064006f0063006b00420072006f007700730065003201000000000000043c0000011e00ffffff000002580000000000000004000000040000000800000008fc00000000"/><default_encoding codec=""/><browse_table_settings><table schema="main" name="books" show_row_id="0" encoding="" plot_x_axis="" unlock_view_pk="_rowid_" freeze_columns="0"><sort/><column_widths><column index="1" value="53"/><column index="2" value="85"/><column index="3" value="62"/><column index="4" value="46"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table><table schema="main" name="countries" show_row_id="0" encoding="" plot_x_axis="" unlock_view_pk="_rowid_" freeze_columns="0"><sort/><column_widths><column index="1" value="68"/><column index="2" value="195"/><column index="3" value="63"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table><table schema="main" name="customers" show_row_id="0" encoding="" plot_x_axis="" unlock_view_pk="_rowid_" freeze_columns="0"><sort/><column_widths><column index="1" value="77"/><column index="2" value="64"/><column index="3" value="78"/><column index="4" value="29"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table><table schema="main" name="employees" show_row_id="0" encoding="" plot_x_axis="" unlock_view_pk="_rowid_" freeze_columns="0"><sort/><column_widths><column index="1" value="79"/><column index="2" value="93"/><column index="3" value="93"/><column index="4" value="265"/><column index="5" value="101"/><column index="6" value="85"/><column index="7" value="46"/><column index="8" value="62"/><column index="9" value="77"/><column index="10" value="93"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table><table schema="main" name="jobs" show_row_id="0" encoding="" plot_x_axis="" unlock_view_pk="_rowid_" freeze_columns="0"><sort/><column_widths><column index="1" value="43"/><column index="2" value="249"/><column index="3" value="70"/><column index="4" value="72"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table><table schema="main" name="sales" show_row_id="0" encoding="" plot_x_axis="" unlock_view_pk="_rowid_" freeze_columns="0"><sort/><column_widths><column index="1" value="48"/><column index="2" value="76"/><column index="3" value="46"/><column index="4" value="51"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table><table schema="main" name="sqlite_sequence" show_row_id="0" encoding="" plot_x_axis="" unlock_view_pk="_rowid_" freeze_columns="0"><sort/><column_widths><column index="1" value="93"/><column index="2" value="39"/></column_widths><filter_values/><conditional_formats/><row_id_formats/><display_formats/><hidden_columns/><plot_y_axes/><global_filter/></table></browse_table_settings></tab_browse><tab_sql><sql name="SQL 1*">-- DROP TABLE IF EXISTS books ;
+-- CREATE TABLE books
+-- (book_id INTEGER,
+-- title TEXT,
+-- author TEXT,
+-- price INTEGER);
+-- INSERT INTO books VALUES 
+-- (1, 'Python Basics', 'Ali', 45000),
+-- (2, 'Java Programming', 'Vali', 60000),
+-- (3, 'C++ Guide', 'Hasan', 55000),
+-- (4, 'Database Design', 'Ali', 70000),
+-- (5, 'HTML &amp; CSS', 'Bek', 30000),
+-- (6, 'JavaScript', 'Jamshid', 65000),
+-- (7, 'SQL Basics', 'Sardor', 50000),
+-- (8, 'React JS', 'Akmal', 80000),
+-- (9, 'PHP', 'Ali', 40000),
+-- (10, 'Data Structures', 'Vali', 75000);
+-- UPDATE books SET price = 50000 WHERE book_id = 3;
+-- UPDATE books SET price = 60000 WHERE author = 'Ali';
+-- UPDATE books SET title = 'SQL Master' WHERE book_id = 1;
+-- DROP TABLE IF EXISTS customers;
+-- CREATE TABLE customers
+-- (customer_id INTEGER,
+-- full_name TEXT,
+-- city TEXT,
+-- age);
+-- INSERT INTO customers(customer_id , full_name , city ,age)
+-- VALUES(1, 'Ali', 'Toshkent', 20),
+-- (2, 'Vali', 'Andijon', 17),
+-- (3, 'Hasan', 'Namangan', 25),
+-- (4, 'Bek', 'Toshkent', 30),
+-- (5, 'Jamshid', 'Fargona', 19),
+-- (6, 'Sardor', 'Samarqand', 16),
+-- (7, 'Akmal', 'Buxoro', 22),
+-- (8, 'Aziz', 'Toshkent', 18),
+-- (9, 'Dilshod', 'Xorazm', 28),
+-- (10, 'Jasur', 'Qarshi', 15);
+-- DELETE FROM customers WHERE age &gt; 18;
+-- DELETE  FROM customers WHERE city = 'Toshkent';
+-- DELETE FROM customers WHERE customer_id = 5;
+-- DROP TABLE IF EXISTS sales;
+-- CREATE TABLE sales 
+-- (sale_id INTEGER,
+-- seller_name TEXT,
+-- region TEXT,
+-- amount INTEGER);
+-- INSERT INTO sales (sale_id , seller_name , region , amount) VALUES
+-- (1, 'Ali', 'North', 25000),
+-- (2, 'Vali', 'South', 30000),
+-- (3, 'Hasan', 'East', 45000),
+-- (4, 'Bek', 'West', 50000),
+-- (5, 'Jamshid', 'North', 35000),
+-- (6, 'Sardor', 'South', 40000),
+-- (7, 'Akmal', 'East', 55000),
+-- (8, 'Aziz', 'North', 60000),
+-- (9, 'Dilshod', 'West', 70000),
+-- (10, 'Jasur', 'South', 20000);
+-- SELECT region, count(*) AS sales_count FROM sales GROUP BY region;
+-- SELECT region , sum(amount) AS sales_sum FROM sales GROUP BY region;
+-- SELECT region , avg(amount) as sales_avg from sales group by region;
+-- SELECT region , max(amount) as sales_max FROM sales group by region;
+-- SELECT region , min(amount) as sales_min FROM sales group by region;
+-- SELECT region , count(*) as sales_count from sales GROUP by region HAVING count(*) &gt; 2;
+-- SELECT region , sum(amount) as sales_max from sales GROUP by region HAVING sum(amount) &gt; 10000;
+-- SELECT region , avg(amount) as sales_avg FROM sales group by region having avg(amount) &gt; 30000;
+-- SELECT region , max(amount) as sales_max FROM sales group by region having max(amount) &gt; 50000;
+-- SELECT region , count(amount) as sales_count FROM sales group by region having count(amount) = 1;
+-- SELECT region , count(*) as sales_count FROM sales group by region having count(*) = 1 ;
+-- DROP TABLE if exists user;
+-- CREATE table user
+-- (user_id INTEGER PRIMARY KEY,
+-- username TEXT);
+-- INSERT INTO user(user_id , username)
+-- VALUES
+-- (1, 'ali01'),
+-- (2, 'vali02'),
+-- (3, 'hasan03'),
+-- (4, 'bek04'),
+-- (5, 'jamshid05'),
+-- (6, 'sardor06'),
+-- (7, 'akmal07'),
+-- (8, 'aziz08'),
+-- (9, 'dilshod09'),
+-- (10, 'jasur10');
+-- -- DROP TABLE if EXISTS profiles;
+-- CREATE TABLE profiles
+-- (profile_id INTEGER,
+-- phone INTEGER,
+-- address TEXT,
+-- user_id INTEGER
+-- FOREIGN KEY(user_id) REFERENCES user(user_id)
+-- );
+-- INSERT INTO profiles (profile_id , phone , address , user_id)
+-- VALUES
+-- (1, '901111111', 'Toshkent', 1),
+-- (2, '902222222', 'Andijon', 2),
+-- (3, '903333333', 'Namangan', 3),
+-- (4, '904444444', 'Fargona', 4),
+-- (5, '905555555', 'Samarqand', 5),
+-- (6, '906666666', 'Buxoro', 6),
+-- (7, '907777777', 'Xorazm', 7),
+-- (8, '908888888', 'Qarshi', 8),
+-- (9, '909999999', 'Navoiy', 9),
+-- (10, '900000000', 'Jizzax', 10);
+-- INSERT INTO profiles(profile_id , phone , address , user_id)
+-- VALUES
+-- (4 , 880550652 , 'xorazmviloyatibogottumani', 12123222);
+DROP TABLE if exists books;
+create TABLE books
+(book_id INTEGER,
+title TEXT,
+author TEXT,
+price INTEGER);
+INSERT into books (book_id , title , author , price)
+VALUES
+(1,'SQL Basics','Ali',45000),
+(2,'Python','Vali',60000),
+(3,'Java','Hasan',70000),
+(4,'C++','Bek',55000),
+(5,'HTML','Ali',30000),
+(6,'CSS','Jamshid',35000),
+(7,'JavaScript','Sardor',80000),
+(8,'React','Akmal',90000),
+(9,'PHP','Ali',40000),
+(10,'Database','Vali',75000);
+UPDATE books SET price = 65000  WHERE book_id = 3;
+UPDATE books  SET price = 50000   where author = 'Ali';
+UPDATE books SET title = 'React JS' WHERE book_id = 8;
+DELETE FROM books where price &gt; 80000;
+DELETE FROM books WHERE author = 'Vali';
+UPDATE books set author = 'Aziz' WHERE book_id = 1;
+UPDATE books SET price = 45000 WHERE price &gt; 40000;
+DELETE FROM books WHERE book_id = 10;
+DROP TABLE if EXISTS customers;
+CREATE TABLE customers 
+(customer_id INTEGER,
+full_name TEXT,
+city TEXT,
+age INTEGER);
+INSERT INTO customers (customer_id , full_name , city , age)
+VALUES
+(1,'Ali','Toshkent',20),
+(2,'Vali','Andijon',18),
+(3,'Hasan','Namangan',25),
+(4,'Bek','Toshkent',30),
+(5,'Jamshid','Fargona',17),
+(6,'Sardor','Samarqand',22),
+(7,'Akmal','Buxoro',28),
+(8,'Aziz','Xorazm',19),
+(9,'Dilshod','Qarshi',24),
+(10,'Jasur','Navoiy',16);
+UPDATE customers SET age = 35 WHERE city = 'Toshkent';
+UPDATE customers set city = 'Andijon' where full_name = 'Jasur';
+DELETE FROM customers WHERE age &gt; 18;
+DELETE FROM customers WHERE city = 'Qarshi';
+UPDATE customers set age = 30 where age &gt; 25;
+update customers set full_name = 'Muxammad' WHERE full_name = 'Ali';
+DELETE FROM customers WHERE city = 'Samarqand';
+DROP TABLE if EXISTS sales;
+CREATE TABLE sales
+(sale_id INTEGER,
+seller_name text,
+region TEXT,
+amount INTEGER);
+INSERT INTO sales (sale_id , seller_name , region , amount)
+VALUES
+(1,'Ali','North',25000),
+(2,'Vali','South',30000),
+(3,'Hasan','East',45000),
+(4,'Bek','West',50000),
+(5,'Jamshid','North',35000),
+(6,'Sardor','South',40000),
+(7,'Akmal','East',55000),
+(8,'Aziz','North',60000),
+(9,'Dilshod','West',70000),
+(10,'Jasur','South',20000);
+SELECT count(amount) FROM sales GROUP BY region;
+SELECT sum(amount) FROM sales GROUP BY region;
+select avg(amount) FROM sales GROUP by region;
+SELECT max(amount) FROM sales GROUP by region;
+SELECT min(amount) FROM sales group by region;
+SELECT count(*) FROM sales group by region HAVING count(*) &gt; 2;
+SELECT sum(amount) FROM sales group by region having sum(amount) &gt; 100000;
+SELECT avg(amount) from sales group by region having avg(amount) &gt; 40000;
+SELECT max(amount) FROM sales group by region having max(amount) &gt; 60000;
+SELECT min(amount) FROM sales group by region having min(amount) &gt; 25000;
+SELECT region, count(amount)  from sales group by region having count(amount) &gt; 2;
+
+
+
+
+
+
+
+
+
+
+
+
+
+SELECT region , sum(amount) FROM sales GROUP by region HAVING sum(amount) &gt; 100000;
+SELECT region , avg(amount) FROM sales group by region HAVING avg(amount) &gt; 30000;
+SELECT region, max(amount) FROM sales GROUP by region HAVING max(amount) &gt; 50000;
+SELECT region , count(*) from sales group by region HAVING count(*) = 1;
+Faqat 1 ta savdoga ega regionlarni chiqaring</sql><current_tab id="0"/></tab_sql></sqlb_project>
